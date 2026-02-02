@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/homework
+    username: postgres
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+aws:
+  s3:
+    endpoint: http://localhost:4566
+    region: us-east-1
+    bucket: homework-attachments
+    access-key: test
+    secret-key: test
